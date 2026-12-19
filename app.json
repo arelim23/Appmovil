@@ -11,14 +11,24 @@
     },
     "android": {
       "adaptiveIcon": {
+        "package": "com.yael.spendsmart",
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
-      }
+      },
+      "package": "com.yael08.spendsmartapp"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "@react-native-community/datetimepicker"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "15059d10-04b5-47bd-bdeb-960a3a920962"
+      }
     }
   }
 }
